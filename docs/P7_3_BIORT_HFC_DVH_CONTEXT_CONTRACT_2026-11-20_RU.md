@@ -71,3 +71,8 @@ doseVolumeLimitChecked = false
 **P7.4 (предложение):** после проверки формата реализовать в **BioRT** отдельный export-adapter, заполняющий только действительно проверенные полями FoR/RTSTRUCT/DVH provenance, показывая `unknown` для отсутствующих; запускать synthetic cross-language golden fixtures C#→JSON→TS; формат применять локально, без выгрузки данных пациентов и автоматической зелёной отметки «passed».
 
 Незакрытые научные задачи: [#56](https://github.com/mesava/HFC-HypoFracCalc-/issues/56), [#59](https://github.com/mesava/HFC-HypoFracCalc-/issues/59), [#104](https://github.com/mesava/HFC-HypoFracCalc-/issues/104), [#107](https://github.com/mesava/HFC-HypoFracCalc-/issues/107).
+
+## Продолжение
+
+[P7.4 — синтетический экспорт BioRT и проверка совместимости](P7_4_BIORT_DVH_PARITY_RU.md)
+добавляет воспроизводимые тесты для версии 0.1.0 без подключения пациентских данных.
